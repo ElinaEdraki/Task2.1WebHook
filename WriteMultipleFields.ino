@@ -5,12 +5,12 @@
 #include <DHT.h>
 #include <DHT_U.h>
 
-char ssid[] = "Nomi";           
-char pass[] = "elina13841384%%"; 
+char ssid[] = "...";           
+char pass[] = "..."; 
 WiFiClient client;
 
 unsigned long myChannelNumber = 3296055;
-const char * myWriteAPIKey = "HAT7GLYGMZ95AT76";
+const char * myWriteAPIKey = "...";
 
 #define DHTPIN 3
 #define DHTTYPE DHT22
